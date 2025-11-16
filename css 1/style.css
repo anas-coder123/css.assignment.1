@@ -1,0 +1,26 @@
+body {
+    background: #0f0f0f;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+.container {
+    text-align: center;
+    color: white;
+    font-size: 32px;
+    letter-spacing: 15px;
+    font-weight: bold;
+}
+
+.line {
+    width: 260px;
+    height: 15px;
+    background: #17b5ad;
+    margin: 20px auto 10px auto;
+}
+
+.word {
+    margin-bottom: 20px;
+}
